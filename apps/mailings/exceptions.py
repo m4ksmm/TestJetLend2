@@ -1,0 +1,2 @@
+class CriticalImportError(Exception):
+    pass
